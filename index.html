@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><title>LearnHub | Study, AI & Career</title>
+<style>
+:root{--bg:#0b1220;--panel:#142238;--text:#edf4ff;--muted:#a9b8cc;--mint:#6ee7c2;--line:#30445e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(145deg,#0b1220,#14243a);color:var(--text);font:16px/1.6 system-ui,Arial,sans-serif}
+.wrap{width:min(1050px,92%);margin:auto}header{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--line);gap:15px;flex-wrap:wrap}
+.logo{font-size:1.35rem;font-weight:850}.logo span,h1 span{color:var(--mint)}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:var(--muted);text-decoration:none}
+.hero{padding:65px 0 45px;display:grid;grid-template-columns:1.3fr .8fr;gap:25px;align-items:center}.tag{color:var(--mint);font-size:.8rem;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.08;margin:12px 0}p{color:var(--muted)}.btn{display:inline-block;padding:11px 16px;border-radius:11px;background:var(--mint);color:#092019;text-decoration:none;font-weight:800;margin:8px 8px 0 0}
+.heroBox,.card,.tool{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}.heroBox{padding:26px}.heroBox b{font-size:3rem}
+section{padding:28px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card h3{margin:6px 0}.card p{font-size:.94rem;margin:5px 0 13px}.card a{color:var(--mint);font-weight:750;text-decoration:none}.icon{font-size:1.8rem}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{width:100%;padding:11px;background:#0b1524;color:white;border:1px solid var(--line);border-radius:9px;margin:7px 0;font:inherit}
+button{border:0;border-radius:9px;padding:10px 14px;background:var(--mint);font-weight:800;cursor:pointer}.mutedBtn{background:#354a65;color:white}.result{color:var(--mint);font-weight:800}.todo{padding-left:20px;color:var(--muted)}.todo li{margin:8px 0}.todo button{background:transparent;color:#ffaaaa;padding:2px 7px}
+.note{padding:16px;border:1px solid #28516a;background:#10283a;border-radius:13px}.foot{border-top:1px solid var(--line);padding:24px 0;margin-top:25px;color:var(--muted);font-size:.9rem}
+@media(max-width:720px){.hero{grid-template-columns:1fr;padding:45px 0 25px}.grid{grid-template-columns:1fr 1fr}.tools{grid-template-columns:1fr}}
+@media(max-width:460px){.grid{grid-template-columns:1fr}}
+</style></head><body>
+<header class="wrap"><div class="logo">Learn<span>Hub</span></div><nav><a href="#learn">Learn</a><a href="#tools">Tools</a><a href="#career">Career</a><a href="#about">About</a></nav></header>
+<main>
+<div class="wrap hero"><div><div class="tag">A free learning space for everyone</div><h1>Learn something.<br><span>Build something.</span></h1><p>Explore beginner-friendly resources for studying, AI, coding and career preparation. Use the free mini tools to plan your learning and stay organised.</p><a class="btn" href="#learn">Explore resources</a><a class="btn" href="#tools">Try free tools</a></div>
+<div class="heroBox"><b>🚀</b><h2>Your next skill starts here</h2><p>Pick one topic, practise it, and create a project you can show others. Small steps make progress.</p><span class="tag">Beginner friendly · Free resources</span></div></div>
+<section class="wrap" id="learn"><h2>Explore learning</h2><p>Start with a topic and learn at your own pace.</p><div class="grid">
+<article class="card"><div class="icon">📚</div><h3>Study skills</h3><p>Learn note-taking, revision and study routines.</p><a href="https://www.khanacademy.org/" target="_blank" rel="noopener">Khan Academy ↗</a></article>
+<article class="card"><div class="icon">🤖</div><h3>AI basics</h3><p>Understand artificial intelligence and machine learning.</p><a href="https://www.ibm.com/think/topics/artificial-intelligence" target="_blank" rel="noopener">Explore AI ↗</a></article>
+<article class="card"><div class="icon">💻</div><h3>Coding</h3><p>Begin learning HTML, CSS, JavaScript and Python.</p><a href="https://www.freecodecamp.org/learn/" target="_blank" rel="noopener">freeCodeCamp ↗</a></article>
+<article class="card" id="career"><div class="icon">🧭</div><h3>Career resources</h3><p>Explore career skills and official employment resources in India.</p><a href="https://www.ncs.gov.in/" target="_blank" rel="noopener">National Career Service ↗</a></article>
+<article class="card"><div class="icon">📝</div><h3>Resume help</h3><p>Find ideas for a clear fresher resume and project descriptions.</p><a href="https://www.canva.com/resumes/templates/" target="_blank" rel="noopener">Resume templates ↗</a></article>
+<article class="card"><div class="icon">🎨</div><h3>Creative skills</h3><p>Explore design, photography and video-editing tutorials.</p><a href="https://www.adobe.com/learn" target="_blank" rel="noopener">Adobe tutorials ↗</a></article>
+</div></section>
+<section class="wrap" id="tools"><h2>Free mini tools</h2><p>These simple tools run inside this website.</p><div class="tools">
+<div class="tool"><h3>⏱️ Study timer</h3><label for="mins">Minutes</label><input class="field" id="mins" type="number" min="1" max="180" value="25"><button id="start">Start</button> <button class="mutedBtn" id="reset">Reset</button><p class="result" id="clock" aria-live="polite">25:00</p></div>
+<div class="tool"><h3>✅ Task list</h3><p>Add tasks for today.</p><input class="field" id="task" placeholder="Example: Practise HTML"><button id="add">Add task</button><ul class="todo" id="tasks"></ul></div>
+</div></section>
+<section class="wrap" id="about"><div class="note"><b>About LearnHub</b><br>This is a free educational resource page. External links open other websites. Check official sources for current course details, exam notices and job vacancies. LearnHub does not collect or submit your personal information.</div></section>
+</main><footer class="wrap foot">© <span id="year"></span> LearnHub · Made for curious learners.</footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+let seconds=1500,tick=null,started=false;const clock=document.getElementById('clock');
+function show(){clock.textContent=String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0')}
+document.getElementById('start').onclick=()=>{if(tick){clearInterval(tick);tick=null;document.getElementById('start').textContent='Resume';return}if(!started){seconds=Math.max(1,Math.min(180,Number(document.getElementById('mins').value)||25))*60;started=true}tick=setInterval(()=>{seconds--;show();if(seconds<=0){clearInterval(tick);tick=null;clock.textContent='Session complete! 🎉';document.getElementById('start').textContent='Start again';started=false}},1000);document.getElementById('start').textContent='Pause'};
+document.getElementById('reset').onclick=()=>{clearInterval(tick);tick=null;started=false;seconds=Math.max(1,Math.min(180,Number(document.getElementById('mins').value)||25))*60;show();document.getElementById('start').textContent='Start'};
+const task=document.getElementById('task'),tasks=document.getElementById('tasks');
+function addTask(){let v=task.value.trim();if(!v)return;let li=document.createElement('li'),cb=document.createElement('input'),txt=document.createElement('span'),del=document.createElement('button');cb.type='checkbox';txt.textContent=' '+v;cb.onchange=()=>{txt.style.textDecoration=cb.checked?'line-through':'none';txt.style.opacity=cb.checked?'.5':'1'};del.textContent='Remove';del.onclick=()=>li.remove();li.append(cb,txt,del);tasks.append(li);task.value=''}
+document.getElementById('add').onclick=addTask;task.addEventListener('keydown',e=>{if(e.key==='Enter')addTask()});
+</script></body></html>
