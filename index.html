@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>LearnHub | Study, AI & Career</title>
+<style>
+:root{--bg:#f3f6fb;--fg:#101827;--card:#fff;--line:#cfd8e6;--accent:#2348c7;--on:#fff}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101827;--fg:#e8eefb;--card:#1a2438;--line:#33425f;--accent:#9db4ff;--on:#101827}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,sans-serif}
+main,header,footer{max-width:720px;margin:auto;padding:16px}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+a{color:var(--accent)}
+h1{font-size:2.2rem;line-height:1.15}
+h2{margin-top:40px}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin:10px 0}
+summary{font-weight:700;cursor:pointer}
+input,button{font:inherit;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg)}
+button{background:var(--accent);color:var(--on);cursor:pointer}
+#time{font-size:3rem;font-weight:700;margin:8px 0}
+li button{margin-left:10px;padding:2px 10px}
+.opt{margin:4px 0}
+h4{margin:14px 0 0}h4+p{margin-top:4px}
+pre{background:var(--bg);padding:12px;border-radius:8px;overflow-x:auto}
+</style>
+</head>
+<body>
+<header>
+<strong>LearnHub</strong>
+<nav><a href="#learn">Learn</a><a href="#tools">Tools</a><a href="#about">About</a></nav>
+</header>
+<main>
+<h1>Learn something. Build something.</h1>
+<p>Beginner lessons for studying, AI, coding and careers. Pick one topic, practise it, and create a project you can show others.</p>
+
+<h2 id="learn">Explore learning</h2>
+<p>Tap a topic to open its lesson.</p>
+
+<details><summary>📚 Study skills</summary><h3>1. Set a goal</h3><p>Make it small and clear: “Solve 10 fraction sums”, not “Study Maths”.</p><h3>2. Plan your week</h3><p>Give difficult subjects your freshest hours. Keep one day partly free to catch up.</p><h3>3. Focus</h3><p>Keep the phone in another room. Study 25 minutes and rest 5. After four rounds, rest longer.</p><h3>4. Take notes</h3><p>Divide the page: questions on the left, notes on the right, a short summary at the bottom.</p><h3>5. Remember longer</h3><ul><li>Recall with the book closed.</li><li>Revise after 1, 3 and 7 days.</li><li>Mix different kinds of problems.</li><li>Teach someone else.</li></ul><h3>6. Before exams</h3><ul><li>Check the syllabus.</li><li>Practise old papers with a timer.</li><li>List your mistakes and redo them.</li><li>Sleep well the night before.</li></ul></details>
+
+<details><summary>🤖 AI basics</summary>
+<h3>1. What is AI?</h3>
+<p><b>Artificial intelligence</b> means computers doing tasks that usually need human thinking. Examples: voice assistants, translation, face unlock and video suggestions.</p>
+<h3>2. Machine learning</h3>
+<p>Instead of writing every rule, we give the computer many examples and it finds patterns. A spam filter learns from emails marked "spam" and "not spam".</p>
+<ul><li><b>Supervised:</b> learns from examples with answers.</li><li><b>Unsupervised:</b> finds groups without answers.</li><li><b>Reinforcement:</b> learns from rewards, as in game playing.</li></ul>
+<h3>3. How a model is made</h3>
+<ol><li>Collect data.</li><li>Clean it.</li><li>Train the model.</li><li>Test it on new data.</li><li>Use it and keep checking it.</li></ol>
+<h3>4. Deep learning and generative AI</h3>
+<p><b>Deep learning</b> uses neural networks with many layers. <b>Generative AI</b> creates text, images or sound. Chatbots learn language patterns and predict what text should come next.</p>
+<h3>5. Use AI to study</h3>
+<p>Ask clearly: "Explain photosynthesis to a Class 8 student with one example." Check facts in your textbook, do not share private details, and do not submit AI work as your own.</p>
+<h3>6. Limits</h3>
+<p>AI can give wrong answers that sound confident. It can also be unfair if its training data is unfair.</p>
+<h3>7. Try it</h3>
+<p>Draw 10 happy and sad faces. List the features that tell them apart. A machine learning model also looks for patterns like these.</p></details>
+
+<details><summary>💻 Coding</summary>
+<p>Coding means writing instructions for a computer. Learn in this order. You need only a text editor and a browser.</p>
+<h3>1. HTML: page content</h3>
+<p>HTML uses tags. <code>&lt;h1&gt;</code> is a heading, <code>&lt;p&gt;</code> a paragraph, <code>&lt;a&gt;</code> a link and <code>&lt;img&gt;</code> a picture. Save this as <b>me.html</b> and open it:</p>
+<pre>&lt;h1&gt;My name&lt;/h1&gt;
+&lt;p&gt;I am learning to code.&lt;/p&gt;</pre>
+<h3>2. CSS: design</h3>
+<p>CSS picks an element and changes its look. Add this to the same file:</p>
+<pre>&lt;style&gt;
+  body { font-family: sans-serif; }
+  h1 { color: blue; }
+&lt;/style&gt;</pre>
+<h3>3. JavaScript: actions</h3>
+<p>JavaScript makes the page respond. A <b>variable</b> stores a value. A <b>function</b> is a set of steps you can reuse.</p>
+<pre>&lt;button onclick="greet()"&gt;Say hello&lt;/button&gt;
+&lt;script&gt;
+function greet() {
+  let name = "Student";
+  alert("Hello " + name);
+}
+&lt;/script&gt;</pre>
+<h3>4. Python: programming logic</h3>
+<p>Install Python from python.org. Save this as <b>marks.py</b> and run it.</p>
+<pre>marks = [72, 85, 90]
+total = 0
+for m in marks:
+    total = total + m
+average = total / len(marks)
+if average >= 40:
+    print("Pass", average)
+else:
+    print("Try again", average)</pre>
+<p><b>list</b> holds many values, <b>for</b> repeats steps, and <b>if</b> makes a decision.</p>
+<h3>5. Build a project</h3>
+<p>Make a profile page with your name, skills, hobbies and a button. Change one thing at a time and check the result. If it breaks, look for a missing bracket, quote or closing tag.</p></details>
+
+<details><summary>🌐 HTML complete beginner course</summary><p>8 chapters. Study them in order.</p><details><summary>Chapter 1: What is HTML</summary><p>HTML describes the content of a web page. Save a file as index.html and open it in a browser.</p><pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;My page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;p&gt;Hello&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre><p><b>Practice:</b> Change the title and the text.</p></details><details><summary>Chapter 2: Text</summary><p>Use h1 to h6 for headings, p for paragraphs, strong for importance and em for emphasis.</p><pre>&lt;h1&gt;About me&lt;/h1&gt;
+&lt;p&gt;I &lt;strong&gt;love&lt;/strong&gt; learning.&lt;/p&gt;</pre><p><b>Practice:</b> Write a heading and two paragraphs.</p></details><details><summary>Chapter 3: Links and images</summary><p>href gives the link address. src gives the image file. alt describes the image.</p><pre>&lt;a href="about.html"&gt;About&lt;/a&gt;
+&lt;img src="me.jpg" alt="My photo" width="200"&gt;</pre><p><b>Practice:</b> Add your photo and one link.</p></details><details><summary>Chapter 4: Lists</summary><p>ul makes bullets, ol makes numbers and li is each item.</p><pre>&lt;ol&gt;
+  &lt;li&gt;Wake up&lt;/li&gt;
+  &lt;li&gt;Study&lt;/li&gt;
+&lt;/ol&gt;</pre><p><b>Practice:</b> List your daily routine.</p></details><details><summary>Chapter 5: Tables</summary><p>tr is a row, th a heading cell and td a data cell.</p><pre>&lt;table&gt;
+  &lt;tr&gt;&lt;th&gt;Day&lt;/th&gt;&lt;th&gt;Subject&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Monday&lt;/td&gt;&lt;td&gt;Maths&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</pre><p><b>Practice:</b> Make a five-day timetable.</p></details><details><summary>Chapter 6: Forms</summary><p>Forms collect input. A label tells the user what to type. Sending the data needs a server or form service.</p><pre>&lt;form&gt;
+  &lt;label&gt;Name &lt;input name="name" required&gt;&lt;/label&gt;
+  &lt;button&gt;Send&lt;/button&gt;
+&lt;/form&gt;</pre><p><b>Practice:</b> Add an email input.</p></details><details><summary>Chapter 7: Page structure</summary><p>header, nav, main, section and footer give parts of a page a clear meaning.</p><pre>&lt;header&gt;My site&lt;/header&gt;
+&lt;main&gt;
+  &lt;section&gt;Lessons&lt;/section&gt;
+&lt;/main&gt;
+&lt;footer&gt;Thank you&lt;/footer&gt;</pre><p><b>Practice:</b> Arrange your page with these tags.</p></details><details><summary>Chapter 8: Final project</summary><p>Build a portfolio with about me, skills, a timetable and contact details you are happy to make public.</p><pre>&lt;nav&gt;
+  &lt;a href="#skills"&gt;Skills&lt;/a&gt;
+&lt;/nav&gt;
+&lt;section id="skills"&gt;
+  &lt;h2&gt;Skills&lt;/h2&gt;
+&lt;/section&gt;</pre><p><b>Practice:</b> Publish it with GitHub Pages.</p></details></details>
+
+<details><summary>🎨 CSS beginner course</summary><p>6 chapters. Study them in order.</p><details><summary>Chapter 1: Selectors</summary><p>A rule selects elements, then sets properties. A dot selects a class.</p><pre>h1 { color: navy; }
+.note { color: green; }</pre><p><b>Practice:</b> Style one heading and one class.</p></details><details><summary>Chapter 2: Text and colour</summary><p>Control the font, size and background.</p><pre>body { font-family: sans-serif; font-size: 18px; background: #f4f4f4; }</pre><p><b>Practice:</b> Choose readable colours.</p></details><details><summary>Chapter 3: Box model</summary><p>Every element has content, padding, border and margin.</p><pre>.card { padding: 16px; border: 1px solid gray; margin: 12px; }</pre><p><b>Practice:</b> Make three cards.</p></details><details><summary>Chapter 4: Flexbox</summary><p>Flexbox arranges items in a row or column.</p><pre>.row { display: flex; gap: 12px; flex-wrap: wrap; }</pre><p><b>Practice:</b> Put your cards in a row.</p></details><details><summary>Chapter 5: Grid</summary><p>Grid makes rows and columns.</p><pre>.gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }</pre><p><b>Practice:</b> Make a photo gallery.</p></details><details><summary>Chapter 6: Mobile design</summary><p>Media queries change the design on small screens.</p><pre>@media (max-width: 600px) {
+  .gallery { grid-template-columns: 1fr; }
+}</pre><p><b>Practice:</b> Make your portfolio fit a phone.</p></details></details>
+
+<details><summary>⚡ JavaScript beginner course</summary><p>6 chapters. Study them in order.</p><details><summary>Chapter 1: Variables</summary><p>const keeps the same reference; let can be reassigned.</p><pre>const name = "Anu";
+let score = 10;
+console.log(name, score);</pre><p><b>Practice:</b> Print your name and age.</p></details><details><summary>Chapter 2: Conditions</summary><p>if and else choose what runs.</p><pre>const mark = 75;
+if (mark &gt;= 40) console.log("Pass");
+else console.log("Try again");</pre><p><b>Practice:</b> Check even or odd.</p></details><details><summary>Chapter 3: Loops</summary><p>A loop repeats work.</p><pre>for (let i = 1; i &lt;= 10; i++) {
+  console.log(5 * i);
+}</pre><p><b>Practice:</b> Print the 7 table.</p></details><details><summary>Chapter 4: Functions</summary><p>A function takes input and returns a result.</p><pre>function add(a, b) {
+  return a + b;
+}
+console.log(add(2, 3));</pre><p><b>Practice:</b> Write a multiply function.</p></details><details><summary>Chapter 5: Arrays and objects</summary><p>Arrays hold lists. Objects hold named values.</p><pre>const marks = [80, 90];
+const student = { name: "Anu", marks };
+console.log(student.marks[0]);</pre><p><b>Practice:</b> Describe three subjects.</p></details><details><summary>Chapter 6: Page events</summary><p>JavaScript can respond to clicks and change the page.</p><pre>&lt;button id="b"&gt;Click&lt;/button&gt;
+&lt;script&gt;
+  document.getElementById("b").onclick = e =&gt; e.target.textContent = "Done";
+&lt;/script&gt;</pre><p><b>Practice:</b> Build a click counter.</p></details></details>
+
+<details><summary>🐍 Python beginner course</summary><p>6 chapters. Study them in order.</p><details><summary>Chapter 1: Print and variables</summary><p>print shows output. Variables store values.</p><pre>name = "Anu"
+print("Hello", name)</pre><p><b>Practice:</b> Print your details.</p></details><details><summary>Chapter 2: Input</summary><p>input returns text, so convert it for maths.</p><pre>age = int(input("Age: "))
+print(age + 1)</pre><p><b>Practice:</b> Add two numbers.</p></details><details><summary>Chapter 3: Conditions</summary><p>Indented lines belong to the if or else.</p><pre>n = 7
+if n % 2 == 0:
+    print("Even")
+else:
+    print("Odd")</pre><p><b>Practice:</b> Find the larger of two numbers.</p></details><details><summary>Chapter 4: Loops</summary><p>range gives a sequence of numbers.</p><pre>for i in range(1, 11):
+    print(5 * i)</pre><p><b>Practice:</b> Add the numbers 1 to 100.</p></details><details><summary>Chapter 5: Lists and dictionaries</summary><p>Lists keep order. Dictionaries match keys to values.</p><pre>marks = {"Maths": 80, "English": 72}
+for subject, m in marks.items():
+    print(subject, m)</pre><p><b>Practice:</b> Store five contacts using made-up data.</p></details><details><summary>Chapter 6: Functions and project</summary><p>Functions organise a program. Build a marks calculator.</p><pre>def average(values):
+    return sum(values) / len(values)
+
+print(average([70, 80, 90]))</pre><p><b>Practice:</b> Also show pass or fail.</p></details></details>
+
+<details><summary>🧩 Programming skills</summary>
+<h3>1. Solve problems in steps</h3>
+<p>Understand the question, write the input and output, list the steps in plain words, then write code.</p>
+<h3>2. Core ideas</h3>
+<ul><li><b>Variables</b> store values.</li><li><b>Conditions</b> make decisions.</li><li><b>Loops</b> repeat work.</li><li><b>Functions</b> reuse steps.</li><li><b>Lists</b> hold many values.</li></ul>
+<h3>3. Example: find the biggest number</h3>
+<pre>numbers = [12, 45, 7]
+biggest = numbers[0]
+for n in numbers:
+    if n > biggest:
+        biggest = n
+print(biggest)</pre>
+<h3>4. Debugging</h3>
+<p>Read the error message, check that line, print values and fix one thing at a time.</p>
+<h3>5. Good habits</h3>
+<p>Use clear names, keep functions small, save versions with Git and GitHub, and practise a little every day.</p>
+<h3>6. Practise in this order</h3>
+<ol><li>Even or odd number.</li><li>Multiplication table.</li><li>Reverse a word.</li><li>Simple calculator.</li><li>To-do list.</li></ol></details>
+
+<details><summary>🧭 Career resources</summary><h3>1. Know yourself</h3><p>Write what you enjoy, what you do well and what you want to improve.</p><h3>2. Explore roles</h3><ul><li><b>Web developer:</b> builds websites.</li><li><b>Data analyst:</b> finds useful facts in data.</li><li><b>Designer:</b> makes things clear and attractive.</li><li><b>Teacher or trainer:</b> helps others learn.</li></ul><h3>3. Make a plan</h3><p>Choose one role. Month 1: basics. Month 2: practice. Month 3: two projects.</p><h3>4. Find opportunities</h3><p>Use college placement cells, company career pages and trusted job sites. Ask seniors about their work.</p><h3>5. Interview</h3><ul><li>Introduce yourself in one minute.</li><li>Explain your project: problem, what you did, result.</li><li>Say honestly when you do not know.</li></ul><h3>6. Stay safe</h3><p>Do not pay for job offers or share bank details or OTPs.</p></details>
+
+<details><summary>📝 Resume help</summary><h3>1. Order</h3><p>Name and contact, objective, education, skills, projects, certificates.</p><h3>2. Objective</h3><p>Example: “Fresher seeking a web developer role, with skills in HTML, CSS and JavaScript.”</p><h3>3. Projects</h3><p>For each one, write what you built, the tools and who it helps. Add a link.</p><h3>4. Check</h3><ul><li>One page, simple font.</li><li>No spelling mistakes.</li><li>Only true skills.</li><li>Save as PDF with your name.</li><li>Change skills to match each job.</li></ul></details>
+
+<details><summary>🎨 Creative skills</summary><h3>1. Design</h3><ul><li>Make the main thing biggest.</li><li>Align items in straight lines.</li><li>Use strong contrast, two fonts and few colours.</li></ul><h3>2. Photography</h3><ul><li>Face the light.</li><li>Place the subject one third from an edge.</li><li>Clean the lens and hold steady.</li></ul><h3>3. Video</h3><ul><li>Write a short script.</li><li>Record in a quiet place.</li><li>Cut pauses and add captions.</li></ul><h3>4. Writing</h3><p>One idea per paragraph. Use short sentences and read your work aloud.</p><h3>5. Project</h3><p>Make a poster and a 30-second video about one study tip. Ask a friend what was unclear.</p></details>
+
+<h2 id="tools">Free mini tools</h2>
+<h3>⏱️ Study timer</h3>
+<label>Minutes <input id="min" type="number" min="1" max="180" value="25" style="width:90px"></label>
+<div id="time" aria-live="polite">25:00</div>
+<button id="start">Start</button> <button id="reset">Reset</button>
+
+<h3>✅ Task list</h3>
+<input id="task" placeholder="Add a task for today"> <button id="add">Add task</button>
+<ul id="list"></ul>
+
+<h2 id="about">About LearnHub</h2>
+<p>A free learning page. It does not collect or submit your personal information.</p>
+</main>
+<footer>© LearnHub · Made for curious learners.</footer>
+<script>
+const $=id=>document.getElementById(id);
+let left=1500,timer=null,end=0;
+const show=()=>$('time').textContent=String(Math.floor(left/60)).padStart(2,'0')+':'+String(left%60).padStart(2,'0');
+const stop=()=>{clearInterval(timer);timer=null;$('start').textContent='Start'};
+const reset=()=>{stop();left=Math.max(1,Math.min(180,Math.floor(+$('min').value)||25))*60;show()};
+$('start').onclick=()=>{
+  if(timer){stop();return}
+  if(!left)reset();
+  end=Date.now()+left*1000;
+  $('start').textContent='Pause';
+  timer=setInterval(()=>{left=Math.max(0,Math.round((end-Date.now())/1000));show();if(!left){stop();$('time').textContent='Done!'}},250);
+};
+$('reset').onclick=reset;
+$('min').onchange=reset;
+function add(){
+  const text=$('task').value.trim();
+  if(!text)return;
+  const li=document.createElement('li'),b=document.createElement('button');
+  li.textContent=text;b.textContent='Done';b.onclick=()=>li.remove();
+  li.append(b);$('list').append(li);$('task').value='';
+}
+$('add').onclick=add;
+$('task').onkeydown=e=>{if(e.key==='Enter')add()};
+document.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{b.parentNode.querySelector('[role=status]').textContent=b.dataset.ok==='1'?'✅ Correct!':'❌ Try again.'});
+</script>
+</body>
+</html>
